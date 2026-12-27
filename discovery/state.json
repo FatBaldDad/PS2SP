@@ -561,18 +561,18 @@
           "1504703727",
           "1408504999"
         ],
-        "lastScannedAt": "2026-12-27T00:05:40.260Z"
+        "lastScannedAt": "2026-12-27T19:10:13.808Z"
       }
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-27T00:05:40.260Z",
-    "finishedAt": "2026-12-27T00:07:37.376Z",
+    "startedAt": "2026-12-27T19:10:13.808Z",
+    "finishedAt": "2026-12-27T19:12:06.395Z",
     "requests": 350,
     "searchRequests": 16,
-    "published": 8,
-    "queued": 1,
-    "ignored": 135,
+    "published": 9,
+    "queued": 9,
+    "ignored": 129,
     "rechecked": 3,
     "stoppedForRateLimit": true,
     "deferredByGitHub": false
@@ -9384,7 +9384,42 @@
       "polarrrris/relcs",
       "masoodskio/riptopl",
       "psangali/slycooperdefinitive",
-      "hypnomalice/vitags"
+      "hypnomalice/vitags",
+      "hypnomalice/drakengard-vita",
+      "lemiur/ghost-master-usa-decomp",
+      "shadwolf-labs/gundam-gihren-warforzeon-guide-ps2-en",
+      "dafex301/hctp-ps2recomp",
+      "cosmicscale/hdd-osd-icon-generator",
+      "rrmmllnn/malisx2",
+      "eventanilha82/ps2-reloaded",
+      "mewheninamemyself/ratchetandclank-quest-vr",
+      "lemiur/xmen-next-dimension-europe-decomp",
+      "decompteam/decompdecomp",
+      "mogami19984-beep/densha-de-go-ps2-patches",
+      "d4rksp4rt4n/mushi113",
+      "icarocarvalho15/ps2-aio-tools",
+      "benstracner/ps2-engine",
+      "fatbalddad/ps2sp",
+      "akivonakira/romp",
+      "virtualonno/turismo3",
+      "joyrider3774/worm_embedded",
+      "vswanagan/xenosaga-trilogy-port",
+      "mikeftv/decompdecomp",
+      "antv311/decompdecomp",
+      "igiteam/decompdecomp",
+      "aybe/decompdecomp",
+      "dimasik1502/decompdecomp",
+      "tolihub/decompdecomp",
+      "lemiur/decompdecomp",
+      "tonosamart/decompdecomp",
+      "retrogamedeveloper/decompdecomp",
+      "nawnie/decompdecomp_sw2",
+      "abilliontokens/decompdecomp",
+      "nathan-js458/cue2vcd-ps2",
+      "mkookvfh/hospital-ps2",
+      "mtlgames/kamiyo-gakuen-genkouroku-kuru-nu-gi-a-en",
+      "donaldbuck-stuck/naruto-uzumaki-chronicles-2-pc-port",
+      "sylphiawindy/vp2s_recomp"
     ]
   }
 }

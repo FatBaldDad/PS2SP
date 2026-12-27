@@ -1772,6 +1772,19 @@
         ]
       },
       {
+        "name": "DaniSBR1/PS2Recomp — branch: godofwar2-ioman",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/godofwar2-ioman",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "DaniSBR1/PS2Recomp",
+          "godofwar2-ioman"
+        ]
+      },
+      {
         "name": "darkozma/opl-Title.cfg-maker — branch: 1.0.0-C++]",
         "url": "https://github.com/darkozma/opl-Title.cfg-maker/tree/1.0.0-C%2B%2B%5D",
         "keywords": [
@@ -2132,6 +2145,19 @@
           "branch",
           "repository",
           "dexlex3/pcsx2_patches",
+          "main"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp — branch: main",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Dheerajchalasani0051/PS2Recomp",
           "main"
         ]
       },
@@ -3147,6 +3173,19 @@
           "repository",
           "foolycooly95/3s-decomp",
           "eff13"
+        ]
+      },
+      {
+        "name": "Fotkurz/PS2Recomp — branch: main",
+        "url": "https://github.com/Fotkurz/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Fotkurz/PS2Recomp",
+          "main"
         ]
       },
       {
@@ -5305,6 +5344,19 @@
           "repository",
           "LuanAlcolea/AthenaEnv",
           "v4-float32-mode"
+        ]
+      },
+      {
+        "name": "lucascvalle/PS2Recomp — branch: darkwatch",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/darkwatch",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "lucascvalle/PS2Recomp",
+          "darkwatch"
         ]
       },
       {
@@ -19651,6 +19703,21 @@
         ]
       },
       {
+        "name": "anxiousintrovert/PS2Recomp@pr/vu1-interpreter-performance — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/anxiousintrovert/PS2Recomp/tree/pr/vu1-interpreter-performance/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "anxiousintrovert/PS2Recomp",
+          "pr/vu1-interpreter-performance",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "apolyaker92/libsmb2@master — examples/picow",
         "url": "https://github.com/apolyaker92/libsmb2/tree/master/examples/picow",
         "keywords": [
@@ -22085,6 +22152,51 @@
         ]
       },
       {
+        "name": "aslanhudajev/PS2RecompPlayground@lemans-sandbox-clean-gs — ps2xRecomp",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/lemans-sandbox-clean-gs/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "lemans-sandbox-clean-gs",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@main — ps2xRecomp/tools",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "aslanhudajev/PS2RecompPlayground@s2000-sandbox — ps2xRuntime",
+        "url": "https://github.com/aslanhudajev/PS2RecompPlayground/tree/s2000-sandbox/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "aslanhudajev/PS2RecompPlayground",
+          "s2000-sandbox",
+          "ps2xRuntime"
+        ]
+      },
+      {
         "name": "asrafaha1-spec/ARMSX2ios@ios16-compat — 3rdparty/zydis",
         "url": "https://github.com/asrafaha1-spec/ARMSX2ios/tree/ios16-compat/3rdparty/zydis",
         "keywords": [
@@ -23702,6 +23814,21 @@
           "Bernard2806/Simple-Media-System",
           "master",
           "iop/USBD"
+        ]
+      },
+      {
+        "name": "BigDaddyJRich/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/BigDaddyJRich/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "BigDaddyJRich/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -26104,6 +26231,21 @@
           "bralynnb/pcsx2",
           "master",
           "tests/ctest/core/GS"
+        ]
+      },
+      {
+        "name": "brickhousestudios/PS2Recomp@feature/performance-patch-1 — ps2xRuntime",
+        "url": "https://github.com/brickhousestudios/PS2Recomp/tree/feature/performance-patch-1/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "brickhousestudios/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xRuntime"
         ]
       },
       {
@@ -32071,6 +32213,21 @@
         ]
       },
       {
+        "name": "cualquiercosa327/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/cualquiercosa327/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "cualquiercosa327/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "cualquiercosa327/sfiii-decomp@main — src/anniversary/port",
         "url": "https://github.com/cualquiercosa327/sfiii-decomp/tree/main/src/anniversary/port",
         "keywords": [
@@ -36470,6 +36627,21 @@
         ]
       },
       {
+        "name": "DaniSBR1/PS2Recomp@godofwar2 — ps2xIOP/src/modules",
+        "url": "https://github.com/DaniSBR1/PS2Recomp/tree/godofwar2/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DaniSBR1/PS2Recomp",
+          "godofwar2",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "DataKnifeAI/pcsx2@1.6.x — 3rdparty/pthreads4w/tests",
         "url": "https://github.com/DataKnifeAI/pcsx2/tree/1.6.x/3rdparty/pthreads4w/tests",
         "keywords": [
@@ -38659,6 +38831,21 @@
           "dfmuniz74/uLaunchELF",
           "master",
           "oldlibs/ps2ftpd"
+        ]
+      },
+      {
+        "name": "Dheerajchalasani0051/PS2Recomp@feature/iop-emulator — ps2xRuntime/vita/module",
+        "url": "https://github.com/Dheerajchalasani0051/PS2Recomp/tree/feature/iop-emulator/ps2xRuntime/vita/module",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Dheerajchalasani0051/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xRuntime/vita/module"
         ]
       },
       {
@@ -43275,6 +43462,36 @@
         ]
       },
       {
+        "name": "DohmBoy64Bit/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/DohmBoy64Bit/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DohmBoy64Bit/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "DohmBoy64Bit/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/DohmBoy64Bit/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "DohmBoy64Bit/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "dokishep/wOPL@badges — modules/ds34bt/ee",
         "url": "https://github.com/dokishep/wOPL/tree/badges/modules/ds34bt/ee",
         "keywords": [
@@ -44502,6 +44719,36 @@
           "duggan/ps2sdk",
           "mx4sio-upstream",
           "iop/hdd/apa-osd"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/gameplay-runtime-metrics — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/gameplay-runtime-metrics/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/gameplay-runtime-metrics",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "dustindustindustin/PS2Recomp@codex/padman-live-input — android",
+        "url": "https://github.com/dustindustindustin/PS2Recomp/tree/codex/padman-live-input/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "dustindustindustin/PS2Recomp",
+          "codex/padman-live-input",
+          "android"
         ]
       },
       {
@@ -51197,6 +51444,21 @@
         ]
       },
       {
+        "name": "fernandoalves25/PS2Recomp@feature/mpeg-decoder — ps2xAnalyzer",
+        "url": "https://github.com/fernandoalves25/PS2Recomp/tree/feature/mpeg-decoder/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "fernandoalves25/PS2Recomp",
+          "feature/mpeg-decoder",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
         "name": "fernandosousagomes0-star/pcsx2-f@master — 3rdparty/vulkan",
         "url": "https://github.com/fernandosousagomes0-star/pcsx2-f/tree/master/3rdparty/vulkan",
         "keywords": [
@@ -52727,6 +52989,81 @@
         ]
       },
       {
+        "name": "Fiztba/PS2Recomp@feature/performance-patch-1 — android",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/feature/performance-patch-1/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "feature/performance-patch-1",
+          "android"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@fix/gs-sprite-coordinate-alignment — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/fix/gs-sprite-coordinate-alignment/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "fix/gs-sprite-coordinate-alignment",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@fix/resume-alias-ownership — ps2xRecomp/tools",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/fix/resume-alias-ownership/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "fix/resume-alias-ownership",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@fix/resume-alias-ownership — ps2xStudio",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/fix/resume-alias-ownership/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "fix/resume-alias-ownership",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "Fiztba/PS2Recomp@hle-initthread — android/app",
+        "url": "https://github.com/Fiztba/PS2Recomp/tree/hle-initthread/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Fiztba/PS2Recomp",
+          "hle-initthread",
+          "android/app"
+        ]
+      },
+      {
         "name": "fjtrujy/Fceumm-PS2@master — libcdvd/ee",
         "url": "https://github.com/fjtrujy/Fceumm-PS2/tree/master/libcdvd/ee",
         "keywords": [
@@ -53054,6 +53391,21 @@
           "Flamby27/HDL-Batch-installer",
           "main",
           "svr"
+        ]
+      },
+      {
+        "name": "flifloa/PS2Recomp@main — ps2xRuntime",
+        "url": "https://github.com/flifloa/PS2Recomp/tree/main/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "flifloa/PS2Recomp",
+          "main",
+          "ps2xRuntime"
         ]
       },
       {
@@ -58254,6 +58606,51 @@
         ]
       },
       {
+        "name": "GustavoHSCruz/PS2Recomp@feature/performance-patch-1 — ps2xAnalyzer",
+        "url": "https://github.com/GustavoHSCruz/PS2Recomp/tree/feature/performance-patch-1/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GustavoHSCruz/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "GustavoHSCruz/PS2Recomp@feature/performance-patch-1 — ps2xIOP",
+        "url": "https://github.com/GustavoHSCruz/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GustavoHSCruz/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "GustavoHSCruz/PS2Recomp@perf/vif-unpack-fast-path — ps2xIOP/src/modules",
+        "url": "https://github.com/GustavoHSCruz/PS2Recomp/tree/perf/vif-unpack-fast-path/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "GustavoHSCruz/PS2Recomp",
+          "perf/vif-unpack-fast-path",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "gw2/Open-PS2-Loader-SMB2-Test@master — modules/ds34bt",
         "url": "https://github.com/gw2/Open-PS2-Loader-SMB2-Test/tree/master/modules/ds34bt",
         "keywords": [
@@ -59501,6 +59898,81 @@
         ]
       },
       {
+        "name": "hedgeg0d/PS2Recomp@fix/raw-sif-init-handshake — ps2xRecomp",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/raw-sif-init-handshake/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/raw-sif-init-handshake",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@fix/route-sif-setreg-getreg — ps2xRecomp/tools",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/route-sif-setreg-getreg/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/route-sif-setreg-getreg",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@fix/route-sif-setreg-getreg — ps2xStudio",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/fix/route-sif-setreg-getreg/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "fix/route-sif-setreg-getreg",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@katamari-progress — ps2xAnalyzer",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/katamari-progress/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "katamari-progress",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "hedgeg0d/PS2Recomp@katamari-progress — ps2xIOP",
+        "url": "https://github.com/hedgeg0d/PS2Recomp/tree/katamari-progress/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hedgeg0d/PS2Recomp",
+          "katamari-progress",
+          "ps2xIOP"
+        ]
+      },
+      {
         "name": "HekutoruMAC/ps2-covers@main — tools",
         "url": "https://github.com/HekutoruMAC/ps2-covers/tree/main/tools",
         "keywords": [
@@ -59800,6 +60272,21 @@
           "hmateran/Open-PS2-Loader-Compatibility-list",
           "main",
           "List/F"
+        ]
+      },
+      {
+        "name": "hogenwang/PS2Recomp@kofxi-Recomp — ps2xRuntime",
+        "url": "https://github.com/hogenwang/PS2Recomp/tree/kofxi-Recomp/ps2xRuntime",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "hogenwang/PS2Recomp",
+          "kofxi-Recomp",
+          "ps2xRuntime"
         ]
       },
       {
@@ -67238,6 +67725,36 @@
         ]
       },
       {
+        "name": "j5252/PS2Recomp@rpi2-armhf — ps2xAnalyzer",
+        "url": "https://github.com/j5252/PS2Recomp/tree/rpi2-armhf/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "j5252/PS2Recomp",
+          "rpi2-armhf",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "j5252/PS2Recomp@rpi2-armhf — ps2xIOP",
+        "url": "https://github.com/j5252/PS2Recomp/tree/rpi2-armhf/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "j5252/PS2Recomp",
+          "rpi2-armhf",
+          "ps2xIOP"
+        ]
+      },
+      {
         "name": "JackerGamer/PCSX2@main — 3rdparty/zydis",
         "url": "https://github.com/JackerGamer/PCSX2/tree/main/3rdparty/zydis",
         "keywords": [
@@ -67655,6 +68172,21 @@
           "jasaaved/pcsx2",
           "wayland-test",
           "3rdparty/libzip"
+        ]
+      },
+      {
+        "name": "JasonAdamHD/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/JasonAdamHD/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JasonAdamHD/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
         ]
       },
       {
@@ -73401,6 +73933,36 @@
         ]
       },
       {
+        "name": "JustBeanie/PS2Recomp@headless-ghidra-export — ps2xAnalyzer",
+        "url": "https://github.com/JustBeanie/PS2Recomp/tree/headless-ghidra-export/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustBeanie/PS2Recomp",
+          "headless-ghidra-export",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "JustBeanie/PS2Recomp@headless-ghidra-export — ps2xIOP",
+        "url": "https://github.com/JustBeanie/PS2Recomp/tree/headless-ghidra-export/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustBeanie/PS2Recomp",
+          "headless-ghidra-export",
+          "ps2xIOP"
+        ]
+      },
+      {
         "name": "JvanFlorez/wLaunchELF_ISR@master — iop/oldlibs/libcdvd",
         "url": "https://github.com/JvanFlorez/wLaunchELF_ISR/tree/master/iop/oldlibs/libcdvd",
         "keywords": [
@@ -77376,6 +77938,21 @@
         ]
       },
       {
+        "name": "lbraganca/PS2Recomp@feature/iop-emulator — android",
+        "url": "https://github.com/lbraganca/PS2Recomp/tree/feature/iop-emulator/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lbraganca/PS2Recomp",
+          "feature/iop-emulator",
+          "android"
+        ]
+      },
+      {
         "name": "LeandrusHP/pcsx2-Silent-Hill-VR@master — 3rdparty/rcheevos",
         "url": "https://github.com/LeandrusHP/pcsx2-Silent-Hill-VR/tree/master/3rdparty/rcheevos",
         "keywords": [
@@ -77808,6 +78385,51 @@
           "literalynn/BurnoutDominatorReversed",
           "next",
           "ps2xStudio"
+        ]
+      },
+      {
+        "name": "litterboks/PS2Recomp@feature/iop-emulator — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/feature/iop-emulator/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "feature/iop-emulator",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "litterboks/PS2Recomp@main — ps2xAnalyzer",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/main/ps2xAnalyzer",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "main",
+          "ps2xAnalyzer"
+        ]
+      },
+      {
+        "name": "litterboks/PS2Recomp@main — ps2xIOP",
+        "url": "https://github.com/litterboks/PS2Recomp/tree/main/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "litterboks/PS2Recomp",
+          "main",
+          "ps2xIOP"
         ]
       },
       {
@@ -80631,6 +81253,51 @@
         ]
       },
       {
+        "name": "lucascvalle/PS2Recomp@main — ps2xRecomp/tools",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/main/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucascvalle/PS2Recomp",
+          "main",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "lucascvalle/PS2Recomp@main — ps2xStudio",
+        "url": "https://github.com/lucascvalle/PS2Recomp/tree/main/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucascvalle/PS2Recomp",
+          "main",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "lucasmrthomaz/PS2Recomp@main — ps2xIOP/src/modules",
+        "url": "https://github.com/lucasmrthomaz/PS2Recomp/tree/main/ps2xIOP/src/modules",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "lucasmrthomaz/PS2Recomp",
+          "main",
+          "ps2xIOP/src/modules"
+        ]
+      },
+      {
         "name": "lucasoliveirateles/gsKit@add-section-compile-examples — examples",
         "url": "https://github.com/lucasoliveirateles/gsKit/tree/add-section-compile-examples/examples",
         "keywords": [
@@ -80958,6 +81625,21 @@
           "luis-fava/ps2sdk",
           "revert-609-spu2_stuff",
           "iop/hdd/pfs"
+        ]
+      },
+      {
+        "name": "LuisFellp/PS2Recomp@upstream-pr — ps2xRecomp",
+        "url": "https://github.com/LuisFellp/PS2Recomp/tree/upstream-pr/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "LuisFellp/PS2Recomp",
+          "upstream-pr",
+          "ps2xRecomp"
         ]
       },
       {
