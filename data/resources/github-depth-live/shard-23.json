@@ -225,6 +225,19 @@
         ]
       },
       {
+        "name": "abilliontokens/PS2Recomp — branch: fix/fpu-ordering",
+        "url": "https://github.com/abilliontokens/PS2Recomp/tree/fix/fpu-ordering",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "abilliontokens/PS2Recomp",
+          "fix/fpu-ordering"
+        ]
+      },
+      {
         "name": "afedchin/libsmb2 — branch: rename-fix",
         "url": "https://github.com/afedchin/libsmb2/tree/rename-fix",
         "keywords": [
@@ -3696,6 +3709,19 @@
         ]
       },
       {
+        "name": "hammadahmed217-cyber/decomp.wtf.test — branch: main",
+        "url": "https://github.com/hammadahmed217-cyber/decomp.wtf.test/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "hammadahmed217-cyber/decomp.wtf.test",
+          "main"
+        ]
+      },
+      {
         "name": "HappyMay2003/CheatDevicePS2 — branch: sys2x6",
         "url": "https://github.com/HappyMay2003/CheatDevicePS2/tree/sys2x6",
         "keywords": [
@@ -5841,6 +5867,19 @@
         ]
       },
       {
+        "name": "MonoBhvr/Butterscotch — branch: bytecode-experiments",
+        "url": "https://github.com/MonoBhvr/Butterscotch/tree/bytecode-experiments",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "MonoBhvr/Butterscotch",
+          "bytecode-experiments"
+        ]
+      },
+      {
         "name": "Mrlinkwii/iris — branch: master",
         "url": "https://github.com/Mrlinkwii/iris/tree/master",
         "keywords": [
@@ -7050,6 +7089,19 @@
         ]
       },
       {
+        "name": "Ouroboros27/ps2dev — branch: master",
+        "url": "https://github.com/Ouroboros27/ps2dev/tree/master",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Ouroboros27/ps2dev",
+          "master"
+        ]
+      },
+      {
         "name": "Patronciozo/Open-PS2-Loader — branch: main",
         "url": "https://github.com/Patronciozo/Open-PS2-Loader/tree/main",
         "keywords": [
@@ -7934,6 +7986,32 @@
         ]
       },
       {
+        "name": "psxdev/newlib — branch: unlabeled-1.1010.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.1010.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.1010.2"
+        ]
+      },
+      {
+        "name": "psxdev/newlib — branch: unlabeled-1.39.2",
+        "url": "https://github.com/psxdev/newlib/tree/unlabeled-1.39.2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "psxdev/newlib",
+          "unlabeled-1.39.2"
+        ]
+      },
+      {
         "name": "PunishedSnake/ps2-magicgate-inspector — branch: feat/0.4.0-dev4-save-transfer-picker3",
         "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/feat/0.4.0-dev4-save-transfer-picker3",
         "keywords": [
@@ -7944,6 +8022,19 @@
           "repository",
           "PunishedSnake/ps2-magicgate-inspector",
           "feat/0.4.0-dev4-save-transfer-picker3"
+        ]
+      },
+      {
+        "name": "PunishedSnake/ps2-magicgate-inspector — branch: release/0.4.2-rc1",
+        "url": "https://github.com/PunishedSnake/ps2-magicgate-inspector/tree/release/0.4.2-rc1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "PunishedSnake/ps2-magicgate-inspector",
+          "release/0.4.2-rc1"
         ]
       },
       {
@@ -7996,6 +8087,136 @@
           "repository",
           "R41nb0wPASTA/VCS_LR5",
           "feature/font-support"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/event-type5-cue-fields",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/event-type5-cue-fields",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/event-type5-cue-fields"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/menu-graph-smooth-target-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/menu-graph-smooth-target-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/menu-graph-smooth-target-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-finish-consolidated-8",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-finish-consolidated-8",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-finish-consolidated-8"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-link-floor-diagnostics",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-link-floor-diagnostics",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-link-floor-diagnostics"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-linked-address-audit",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-linked-address-audit",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-linked-address-audit"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-line-state",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-line-state",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-line-state"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-rw-slot-census",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-rw-slot-census",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-rw-slot-census"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/p3fes-source-review",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/p3fes-source-review",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/p3fes-source-review"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/persona-close-named-offsets",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/persona-close-named-offsets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/persona-close-named-offsets"
+        ]
+      },
+      {
+        "name": "Raikaru/Persona4-Decompilation — branch: cleanup/whole-repo-effect-projection",
+        "url": "https://github.com/Raikaru/Persona4-Decompilation/tree/cleanup/whole-repo-effect-projection",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Raikaru/Persona4-Decompilation",
+          "cleanup/whole-repo-effect-projection"
         ]
       },
       {
@@ -9312,6 +9533,19 @@
         ]
       },
       {
+        "name": "SynapticDreams/decomp.wtf — branch: sms/04b-path-budgets",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/04b-path-budgets",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "SynapticDreams/decomp.wtf",
+          "sms/04b-path-budgets"
+        ]
+      },
+      {
         "name": "sysfce2/libretro-ps2 — branch: newrebasing",
         "url": "https://github.com/sysfce2/libretro-ps2/tree/newrebasing",
         "keywords": [
@@ -9829,6 +10063,19 @@
           "repository",
           "uyjulian/ps2-packer",
           "master"
+        ]
+      },
+      {
+        "name": "uyjulian/ps2dev — branch: ghcr_upload",
+        "url": "https://github.com/uyjulian/ps2dev/tree/ghcr_upload",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "uyjulian/ps2dev",
+          "ghcr_upload"
         ]
       },
       {
@@ -89098,6 +89345,51 @@
         ]
       },
       {
+        "name": "n-delic/decompdecomp@feat/fork-brief-asm-paging — projects/demo-fork",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@feat/fork-brief-asm-paging — projects/zlib-n64/original",
+        "url": "https://github.com/n-delic/decompdecomp/tree/feat/fork-brief-asm-paging/projects/zlib-n64/original",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "feat/fork-brief-asm-paging",
+          "projects/zlib-n64/original"
+        ]
+      },
+      {
+        "name": "n-delic/decompdecomp@fix/pc-import-own-compiler-pack — src/decompnet/app",
+        "url": "https://github.com/n-delic/decompdecomp/tree/fix/pc-import-own-compiler-pack/src/decompnet/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "n-delic/decompdecomp",
+          "fix/pc-import-own-compiler-pack",
+          "src/decompnet/app"
+        ]
+      },
+      {
         "name": "naelqoe02/FreeMcBoot-Installer@EE_SIO — 1966/__Package/INSTALL/APPS",
         "url": "https://github.com/naelqoe02/FreeMcBoot-Installer/tree/EE_SIO/1966/__Package/INSTALL/APPS",
         "keywords": [
@@ -95744,6 +96036,21 @@
         ]
       },
       {
+        "name": "neoh4x0r/ps2dev@move-to-submodules — makefiles/ps2toolchain/ee",
+        "url": "https://github.com/neoh4x0r/ps2dev/tree/move-to-submodules/makefiles/ps2toolchain/ee",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "neoh4x0r/ps2dev",
+          "move-to-submodules",
+          "makefiles/ps2toolchain/ee"
+        ]
+      },
+      {
         "name": "NERODEX/Open-PS2-Loader@master — labs/lwnbdsvr",
         "url": "https://github.com/NERODEX/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
         "keywords": [
@@ -98636,6 +98943,36 @@
           "olokos/Open-PS2-Loader-olokos",
           "master",
           "modules/iopcore/cdvdman"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — 3rdparty/fmt",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/3rdparty/fmt",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "3rdparty/fmt"
+        ]
+      },
+      {
+        "name": "oltolm/pcsx2@mingw-w64 — updater",
+        "url": "https://github.com/oltolm/pcsx2/tree/mingw-w64/updater",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "oltolm/pcsx2",
+          "mingw-w64",
+          "updater"
         ]
       },
       {
@@ -110212,6 +110549,66 @@
           "repository internals",
           "psxdev/newlib",
           "cr-0x5f1",
+          "winsup/doc"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — newlib/libc/xdr",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/newlib/libc/xdr",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "newlib/libc/xdr"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — winsup/cygserver",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/winsup/cygserver",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "winsup/cygserver"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@cygwin-64bit-branch — winsup/mingw/samples",
+        "url": "https://github.com/psxdev/newlib/tree/cygwin-64bit-branch/winsup/mingw/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "cygwin-64bit-branch",
+          "winsup/mingw/samples"
+        ]
+      },
+      {
+        "name": "psxdev/newlib@ee-v4.1.0 — winsup/doc",
+        "url": "https://github.com/psxdev/newlib/tree/ee-v4.1.0/winsup/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "psxdev/newlib",
+          "ee-v4.1.0",
           "winsup/doc"
         ]
       },
@@ -124115,6 +124512,231 @@
         ]
       },
       {
+        "name": "SynapticDreams/decomp.wtf@fix/assembly-focus-launch — projects/demo-fork/tools",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/fix/assembly-focus-launch/projects/demo-fork/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "fix/assembly-focus-launch",
+          "projects/demo-fork/tools"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@fix/assembly-focus-launch — tools",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/fix/assembly-focus-launch/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "fix/assembly-focus-launch",
+          "tools"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/00-tool-backed-gate — plugins",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/00-tool-backed-gate/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/00-tool-backed-gate",
+          "plugins"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/02-profile-selection — examples",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/02-profile-selection/examples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/02-profile-selection",
+          "examples"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/02-profile-selection — src/decompnet/forks/ds_template/tools",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/02-profile-selection/src/decompnet/forks/ds_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/02-profile-selection",
+          "src/decompnet/forks/ds_template/tools"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/02-profile-selection — tests/fixtures/ps1",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/02-profile-selection/tests/fixtures/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/02-profile-selection",
+          "tests/fixtures/ps1"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/03f-project-mapper-integration — plugins",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/03f-project-mapper-integration/plugins",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/03f-project-mapper-integration",
+          "plugins"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/04d-callee-effects — projects/demo",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/04d-callee-effects/projects/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/04d-callee-effects",
+          "projects/demo"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/04h-codemasters — site",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/04h-codemasters/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/04h-codemasters",
+          "site"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/05c-resplit-history — src/decompnet/app/static/demo",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/05c-resplit-history/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/05c-resplit-history",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/05e-archive-recovery — src/decompnet/app/static/demo",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/05e-archive-recovery/src/decompnet/app/static/demo",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/05e-archive-recovery",
+          "src/decompnet/app/static/demo"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/05g-profile-migration — site/tools",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/05g-profile-migration/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/05g-profile-migration",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/07c-symbol-workflow — projects/demo-fork",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/07c-symbol-workflow/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/07c-symbol-workflow",
+          "projects/demo-fork"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/08a-annotation-schema — site/tools",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/08a-annotation-schema/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/08a-annotation-schema",
+          "site/tools"
+        ]
+      },
+      {
+        "name": "SynapticDreams/decomp.wtf@sms/08b-correction-workflow — projects/demo-fork",
+        "url": "https://github.com/SynapticDreams/decomp.wtf/tree/sms/08b-correction-workflow/projects/demo-fork",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "SynapticDreams/decomp.wtf",
+          "sms/08b-correction-workflow",
+          "projects/demo-fork"
+        ]
+      },
+      {
         "name": "sync-on-luma/xebplus-neutrino-loader-plugin@main — XEBPLUS/APPS",
         "url": "https://github.com/sync-on-luma/xebplus-neutrino-loader-plugin/tree/main/XEBPLUS/APPS",
         "keywords": [
@@ -124459,6 +125081,21 @@
           "tallero/FreeMcBoot",
           "master",
           "modules/mcsio2"
+        ]
+      },
+      {
+        "name": "TamaribaEmu/OpenPS2BIOS@main — src/iop",
+        "url": "https://github.com/TamaribaEmu/OpenPS2BIOS/tree/main/src/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "TamaribaEmu/OpenPS2BIOS",
+          "main",
+          "src/iop"
         ]
       },
       {
@@ -140302,6 +140939,36 @@
         ]
       },
       {
+        "name": "yansigit/ClassiCube@master — doc",
+        "url": "https://github.com/yansigit/ClassiCube/tree/master/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yansigit/ClassiCube",
+          "master",
+          "doc"
+        ]
+      },
+      {
+        "name": "yansigit/ClassiCube@master — misc",
+        "url": "https://github.com/yansigit/ClassiCube/tree/master/misc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yansigit/ClassiCube",
+          "master",
+          "misc"
+        ]
+      },
+      {
         "name": "yccsword/hdl-dump@0.8.x — svr/iop3",
         "url": "https://github.com/yccsword/hdl-dump/tree/0.8.x/svr/iop3",
         "keywords": [
@@ -140419,6 +141086,51 @@
           "yigitselim/Open-PS2-Loader",
           "master",
           "modules/network/nbns"
+        ]
+      },
+      {
+        "name": "Yivas/decompdecomp@tidy-codebase — site",
+        "url": "https://github.com/Yivas/decompdecomp/tree/tidy-codebase/site",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Yivas/decompdecomp",
+          "tidy-codebase",
+          "site"
+        ]
+      },
+      {
+        "name": "Yivas/decompdecomp@tidy-codebase — src/decompnet/forks/pc_template/tools",
+        "url": "https://github.com/Yivas/decompdecomp/tree/tidy-codebase/src/decompnet/forks/pc_template/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Yivas/decompdecomp",
+          "tidy-codebase",
+          "src/decompnet/forks/pc_template/tools"
+        ]
+      },
+      {
+        "name": "ymzuowei/decomp.wtf@main — site/tools",
+        "url": "https://github.com/ymzuowei/decomp.wtf/tree/main/site/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ymzuowei/decomp.wtf",
+          "main",
+          "site/tools"
         ]
       },
       {
