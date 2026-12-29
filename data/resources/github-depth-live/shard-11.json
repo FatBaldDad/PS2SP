@@ -1707,6 +1707,32 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: AndroidUI2",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AndroidUI2",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "AndroidUI2"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: VU1c",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "VU1c"
+        ]
+      },
+      {
         "name": "danielt3/binutils-gdb — branch: binutils-2_19-branch",
         "url": "https://github.com/danielt3/binutils-gdb/tree/binutils-2_19-branch",
         "keywords": [
@@ -10209,6 +10235,19 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp — branch: feature/mc0-io",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/feature/mc0-io",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "Whoneon/PS2Recomp",
+          "feature/mc0-io"
+        ]
+      },
+      {
         "name": "whozghiar/jak-project — branch: master",
         "url": "https://github.com/whozghiar/jak-project/tree/master",
         "keywords": [
@@ -10466,6 +10505,19 @@
           "repository",
           "Yakuru-43/PS2Recomp",
           "pr/gs-window-wrap"
+        ]
+      },
+      {
+        "name": "yehudy-hr-dev/PS2Recomp — branch: main",
+        "url": "https://github.com/yehudy-hr-dev/PS2Recomp/tree/main",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "yehudy-hr-dev/PS2Recomp",
+          "main"
         ]
       },
       {
@@ -10865,6 +10917,21 @@
           "1247847495/ps2gl",
           "master",
           "examples/box"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — sdlmixer/src",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/sdlmixer/src",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "sdlmixer/src"
         ]
       },
       {
@@ -15730,6 +15797,51 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/d3d12memalloc",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/d3d12memalloc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/d3d12memalloc"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/lzma",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/lzma",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/lzma"
+        ]
+      },
+      {
+        "name": "ad4013124alpha-source/pcsx2@master — tests/ctest/core/GS",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/tests/ctest/core/GS",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "tests/ctest/core/GS"
+        ]
+      },
+      {
         "name": "adaltonfernando/AthenaEnv@main — src/quickjs/examples",
         "url": "https://github.com/adaltonfernando/AthenaEnv/tree/main/src/quickjs/examples",
         "keywords": [
@@ -19824,6 +19936,21 @@
           "Andreisgl/tyra",
           "port/ps2dev-2.0",
           "engine/inc/renderer/core/gs"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — port/null",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/port/null",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "port/null"
         ]
       },
       {
@@ -34996,6 +35123,186 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/gc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/gc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/gc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/ps1",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/ps1",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/ps1"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/vita",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/vita",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/vita"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@AngledLighting — misc/xbox360",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/AngledLighting/misc/xbox360",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "AngledLighting",
+          "misc/xbox360"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcoptim — misc/psp",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcoptim/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcoptim",
+          "misc/psp"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@dcsound — misc/psp",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/dcsound/misc/psp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "dcsound",
+          "misc/psp"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@GUIRE12 — android/app",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/GUIRE12/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "GUIRE12",
+          "android/app"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@LightMod — ClassicalSharp/Game",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/LightMod/ClassicalSharp/Game",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "LightMod",
+          "ClassicalSharp/Game"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/android",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/android",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/android"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/saturn",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/saturn",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/saturn"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1c — misc/gba",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1c/misc/gba",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1c",
+          "misc/gba"
+        ]
+      },
+      {
         "name": "daf0x/Open-PS2-Loader@master — labs/lwnbdsvr",
         "url": "https://github.com/daf0x/Open-PS2-Loader/tree/master/labs/lwnbdsvr",
         "keywords": [
@@ -49100,6 +49407,21 @@
           "EboChain/pcsx2-libretro",
           "refactor-branch",
           "3rdparty/glslang"
+        ]
+      },
+      {
+        "name": "eclipsebladestudioficial/NaedalusX64@master — Source/SysPSP/PRX/KernelButtons",
+        "url": "https://github.com/eclipsebladestudioficial/NaedalusX64/tree/master/Source/SysPSP/PRX/KernelButtons",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "eclipsebladestudioficial/NaedalusX64",
+          "master",
+          "Source/SysPSP/PRX/KernelButtons"
         ]
       },
       {
@@ -75374,6 +75696,36 @@
           "JustBeanie/PS2Recomp",
           "headless-ghidra-export",
           "ps2xRuntime"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools/bin2c",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools/bin2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools/bin2c"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools/bin2c",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools/bin2c",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools/bin2c"
         ]
       },
       {
@@ -115002,6 +115354,21 @@
         ]
       },
       {
+        "name": "remove-before-flight/Open-PS2-Loader@master — labs/opltestiso/iop/freeram",
+        "url": "https://github.com/remove-before-flight/Open-PS2-Loader/tree/master/labs/opltestiso/iop/freeram",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "remove-before-flight/Open-PS2-Loader",
+          "master",
+          "labs/opltestiso/iop/freeram"
+        ]
+      },
+      {
         "name": "requeijaum/FreeMcBoot@master — Changed source for external projects/gsKit/ee/gs",
         "url": "https://github.com/requeijaum/FreeMcBoot/tree/master/Changed%20source%20for%20external%20projects/gsKit/ee/gs",
         "keywords": [
@@ -139456,6 +139823,36 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@issue-75-ghidra-map-fix-v2 — ps2xRecomp/tools",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-75-ghidra-map-fix-v2/ps2xRecomp/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-75-ghidra-map-fix-v2",
+          "ps2xRecomp/tools"
+        ]
+      },
+      {
+        "name": "Whoneon/PS2Recomp@issue-75-ghidra-map-fix-v2 — ps2xStudio",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-75-ghidra-map-fix-v2/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-75-ghidra-map-fix-v2",
+          "ps2xStudio"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@704x480 — iop/ds34bt",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/704x480/iop/ds34bt",
         "keywords": [
@@ -142292,6 +142689,66 @@
           "yang123vc/libsmb2",
           "master",
           "cmake/Modules"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/fpu-sqrt-rsqrt-operands — android/app",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/fpu-sqrt-rsqrt-operands/android/app",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/fpu-sqrt-rsqrt-operands",
+          "android/app"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/gs-load-store-image-packets — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/gs-load-store-image-packets/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/gs-load-store-image-packets",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu-vsqi-vsqd — ps2xRuntime/src/lib/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu-vsqi-vsqd/ps2xRuntime/src/lib/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu-vsqi-vsqd",
+          "ps2xRuntime/src/lib/gs"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/vu-vsqi-vsqd — ps2xTest",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/vu-vsqi-vsqd/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/vu-vsqi-vsqd",
+          "ps2xTest"
         ]
       },
       {

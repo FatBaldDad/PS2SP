@@ -1629,6 +1629,32 @@
         ]
       },
       {
+        "name": "d3nd3/ClassiCube — branch: ParticleCollisions",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/ParticleCollisions",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "ParticleCollisions"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube — branch: Shadlyay",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/Shadlyay",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "repository",
+          "d3nd3/ClassiCube",
+          "Shadlyay"
+        ]
+      },
+      {
         "name": "daf0x/Open-PS2-Loader — branch: master",
         "url": "https://github.com/daf0x/Open-PS2-Loader/tree/master",
         "keywords": [
@@ -10508,6 +10534,51 @@
         ]
       },
       {
+        "name": "1247847495/ps2sdk-ports@master — ode/OPCODE",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/ode/OPCODE",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "ode/OPCODE"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — romfs/samples",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/romfs/samples",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "romfs/samples"
+        ]
+      },
+      {
+        "name": "1247847495/ps2sdk-ports@master — romfs/tools/genromfs",
+        "url": "https://github.com/1247847495/ps2sdk-ports/tree/master/romfs/tools/genromfs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "1247847495/ps2sdk-ports",
+          "master",
+          "romfs/tools/genromfs"
+        ]
+      },
+      {
         "name": "1247847495/wLaunchELF_R3Z@master — scripts/srxfixup",
         "url": "https://github.com/1247847495/wLaunchELF_R3Z/tree/master/scripts/srxfixup",
         "keywords": [
@@ -15308,6 +15379,21 @@
         ]
       },
       {
+        "name": "ad4013124alpha-source/pcsx2@master — 3rdparty/winwil",
+        "url": "https://github.com/ad4013124alpha-source/pcsx2/tree/master/3rdparty/winwil",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ad4013124alpha-source/pcsx2",
+          "master",
+          "3rdparty/winwil"
+        ]
+      },
+      {
         "name": "adamwilt/libsmb2@small — lib",
         "url": "https://github.com/adamwilt/libsmb2/tree/small/lib",
         "keywords": [
@@ -19601,6 +19687,21 @@
           "Andreisgl/tyra",
           "port/ps2dev-2.0",
           "demo/src/states/game"
+        ]
+      },
+      {
+        "name": "andreyvdl/ico-pc@main — tools",
+        "url": "https://github.com/andreyvdl/ico-pc/tree/main/tools",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "andreyvdl/ico-pc",
+          "main",
+          "tools"
         ]
       },
       {
@@ -34372,6 +34473,81 @@
           "cy33hc/libsmb2",
           "ps4",
           "examples"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@FireStuff — doc",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/FireStuff/doc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "FireStuff",
+          "doc"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@MenuOptions — misc/n64",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/MenuOptions/misc/n64",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "MenuOptions",
+          "misc/n64"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@Snowy — src/Client",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/Snowy/src/Client",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "Snowy",
+          "src/Client"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/atari_st",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/atari_st",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/atari_st"
+        ]
+      },
+      {
+        "name": "d3nd3/ClassiCube@VU1 — misc/symbian",
+        "url": "https://github.com/d3nd3/ClassiCube/tree/VU1/misc/symbian",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "d3nd3/ClassiCube",
+          "VU1",
+          "misc/symbian"
         ]
       },
       {
@@ -73776,6 +73952,36 @@
           "JustBeanie/PS2Recomp",
           "headless-ghidra-export",
           "android/app"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@main — tools/jsonproc",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/main/tools/jsonproc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "main",
+          "tools/jsonproc"
+        ]
+      },
+      {
+        "name": "JustKidding23/Pokemon-Emerald-PSP@psp — tools/jsonproc",
+        "url": "https://github.com/JustKidding23/Pokemon-Emerald-PSP/tree/psp/tools/jsonproc",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "JustKidding23/Pokemon-Emerald-PSP",
+          "psp",
+          "tools/jsonproc"
         ]
       },
       {
@@ -140693,6 +140899,21 @@
         ]
       },
       {
+        "name": "Whoneon/PS2Recomp@issue-13-pad — ps2xTest",
+        "url": "https://github.com/Whoneon/PS2Recomp/tree/issue-13-pad/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "Whoneon/PS2Recomp",
+          "issue-13-pad",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "wilbertduenk/wLaunchELF_ISR@704x480 — iop/ds34usb",
         "url": "https://github.com/wilbertduenk/wLaunchELF_ISR/tree/704x480/iop/ds34usb",
         "keywords": [
@@ -142855,6 +143076,21 @@
         ]
       },
       {
+        "name": "xirtus/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/xirtus/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "xirtus/PS2Recomp",
+          "main",
+          "ps2xTest"
+        ]
+      },
+      {
         "name": "Xkower8181/sfiii-decomp@damage_bug_match — include/sf33rd/Source/Game",
         "url": "https://github.com/Xkower8181/sfiii-decomp/tree/damage_bug_match/include/sf33rd/Source/Game",
         "keywords": [
@@ -144037,6 +144273,51 @@
         ]
       },
       {
+        "name": "yanm1103/PS2Recomp@feature/performance-patch-1 — ps2xIOP/include/ps2x/iop",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/feature/performance-patch-1/ps2xIOP/include/ps2x/iop",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "feature/performance-patch-1",
+          "ps2xIOP/include/ps2x/iop"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@fix/fpu-sqrt-rsqrt-operands — ps2xIOP",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/fix/fpu-sqrt-rsqrt-operands/ps2xIOP",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "fix/fpu-sqrt-rsqrt-operands",
+          "ps2xIOP"
+        ]
+      },
+      {
+        "name": "yanm1103/PS2Recomp@main — ps2xRuntime/include/runtime/gs",
+        "url": "https://github.com/yanm1103/PS2Recomp/tree/main/ps2xRuntime/include/runtime/gs",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "yanm1103/PS2Recomp",
+          "main",
+          "ps2xRuntime/include/runtime/gs"
+        ]
+      },
+      {
         "name": "yansigit/ClassiCube@master — misc/xbox",
         "url": "https://github.com/yansigit/ClassiCube/tree/master/misc/xbox",
         "keywords": [
@@ -144759,6 +145040,51 @@
         ]
       },
       {
+        "name": "ZackLucas/PS2Recomp-GOW2@ccr-b160ff76-s5linl — ps2xStudio",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/ccr-b160ff76-s5linl/ps2xStudio",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "ccr-b160ff76-s5linl",
+          "ps2xStudio"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@main — ps2xRecomp",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/main/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "main",
+          "ps2xRecomp"
+        ]
+      },
+      {
+        "name": "ZackLucas/PS2Recomp-GOW2@release — ps2xRecomp",
+        "url": "https://github.com/ZackLucas/PS2Recomp-GOW2/tree/release/ps2xRecomp",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "ZackLucas/PS2Recomp-GOW2",
+          "release",
+          "ps2xRecomp"
+        ]
+      },
+      {
         "name": "zahirkelloud/Open-PS2-Loader@master — modules/pademu",
         "url": "https://github.com/zahirkelloud/Open-PS2-Loader/tree/master/modules/pademu",
         "keywords": [
@@ -145101,6 +145427,21 @@
           "zhaog100/neutrino",
           "v1.6.z",
           "iop/fhi_file"
+        ]
+      },
+      {
+        "name": "zianksm/PS2Recomp@main — ps2xTest",
+        "url": "https://github.com/zianksm/PS2Recomp/tree/main/ps2xTest",
+        "keywords": [
+          "PS2",
+          "PlayStation 2",
+          "GitHub",
+          "branch",
+          "nested project",
+          "repository internals",
+          "zianksm/PS2Recomp",
+          "main",
+          "ps2xTest"
         ]
       },
       {
